@@ -8,13 +8,8 @@ struct MindNode: Identifiable, Equatable {
     var children: [MindNode] = []
     var collapsed = false
 
-    static let sample = MindNode(title: "Central Idea", children: [
-        MindNode(title: "Goals", children: [MindNode(title: "Short term"), MindNode(title: "Long term")]),
-        MindNode(title: "Ideas"),
-        MindNode(title: "Resources"),
-        MindNode(title: "Next steps", children: [MindNode(title: "Press Tab to add a child"),
-                                                 MindNode(title: "Return adds a sibling")]),
-    ])
+    /// What File ▸ New opens: just the central idea, nothing else to delete.
+    static var blank: MindNode { MindNode(title: "Central Idea") }
 
     // MARK: Index-path addressing ([] is the root)
 

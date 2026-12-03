@@ -17,7 +17,7 @@ final class MindMapDocument: ReferenceFileDocument {
     /// the user added by hand live here, and the app never edits those.
     private(set) var frontMatter: FrontMatter
 
-    init(root: MindNode = .sample) { self.root = root; frontMatter = FrontMatter() }
+    init(root: MindNode = .blank) { self.root = root; frontMatter = FrontMatter() }
 
     required init(configuration: ReadConfiguration) throws {
         guard let data = configuration.file.regularFileContents,

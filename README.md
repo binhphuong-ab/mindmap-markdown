@@ -180,8 +180,7 @@ or **File ▸ Open…** to open an existing `.md` file.
 <img src="docs/images/editing.webp" alt="Adding a new idea called 'Ghibli Museum' under the Tokyo branch" width="900">
 </div>
 
-1. **Name your big idea.** A new map starts with *Central Idea* in the middle and a few example
-   branches (rename or delete them as you like). The central idea is already selected — just
+1. **Name your big idea.** A new map starts with just *Central Idea* in the middle. It is already selected — just
    start typing to replace it, then press **Return**.
 2. **Add a branch.** Press **Tab**. A new box appears; type your idea and press **Return**.
 3. **Add the next branch.** Press **Return** again for another idea at the same level.
